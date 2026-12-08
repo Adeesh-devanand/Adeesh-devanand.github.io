@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adeesh Devanand · Software Engineer (AI systems, backend, embedded)</title>
+  <meta name="description" content="Adeesh Devanand: UBC Computer Science student and co-op engineer at Ericsson. AI agentic systems and the frameworks that test and tune them, and Vetra, a full-stack hardware product. Open to internships from Summer 2027.">
+  <link rel="canonical" href="https://adeesh-devanand.github.io/">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="color-scheme" content="dark light">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Adeesh Devanand · Software Engineer">
+  <meta property="og:description" content="AI systems, backend and embedded. Co-op at Ericsson, ex-Nokia, founder of Vetra. Open to internships from Summer 2027.">
+  <meta property="og:url" content="https://adeesh-devanand.github.io/">
+  <meta property="og:image" content="https://adeesh-devanand.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/adeesh.jpg">
+  <link rel="preload" href="assets/img/adeesh.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    // Apply the saved or system theme before first paint, so the page never flashes.
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = "dark"; }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Adeesh Devanand",
+    "url": "https://adeesh-devanand.github.io/",
+    "image": "https://adeesh-devanand.github.io/assets/img/adeesh.jpg",
+    "jobTitle": "RAN Reliability Engineer (Co-op)",
+    "worksFor": { "@type": "Organization", "name": "Ericsson" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of British Columbia" },
+    "email": "mailto:adeeshdevanand@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Vancouver", "addressRegion": "BC", "addressCountry": "CA" },
+    "sameAs": [
+      "https://www.linkedin.com/in/adeesh-devanand",
+      "https://github.com/Adeesh-devanand",
+      "https://myvetra.ca/"
+    ],
+    "knowsAbout": ["AI agents", "Model Context Protocol", "LLM evaluation", "Kubernetes", "Kafka", "AWS", "Embedded firmware", "BLE"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <!-- Inline icon sprite -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4 2h16a2 2 0 012 2v16a2 2 0 01-2 2H4a2 2 0 01-2-2V4a2 2 0 012-2zM6 10h3v8H6zM7.5 5.6a1.6 1.6 0 110 3.2 1.6 1.6 0 010-3.2zM11 10h2.9v1.2c.4-.8 1.5-1.4 2.8-1.4 2.3 0 3.3 1.4 3.3 3.9V18h-3v-3.9c0-1.1-.4-1.8-1.3-1.8-1 0-1.7.7-1.7 1.9V18h-3z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></g></symbol>
+  </svg>
+
+  <div class="layout">
+    <!-- ============ LEFT: identity, sticky on desktop ============ -->
+    <header class="side">
+      <div class="side-inner">
+        <picture>
+          <source srcset="assets/img/adeesh.webp" type="image/webp">
+          <img class="avatar" src="assets/img/adeesh.jpg" width="112" height="112" alt="Portrait of Adeesh Devanand">
+        </picture>
+
+        <h1 class="name">Adeesh Devanand</h1>
+        <p class="role">Software engineer · AI systems, backend &amp; embedded</p>
+        <p class="pitch">I build AI agentic systems, the frameworks that test and tune them, and hardware that ships.</p>
+
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to internships from Summer 2027 · Canada &amp; US</p>
+        <p class="where"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Vancouver, BC · on co-op in Ottawa</p>
+
+        <nav class="toc" aria-label="Sections">
+          <ul>
+            <li><a href="#about"><span class="bar"></span>About</a></li>
+            <li><a href="#experience"><span class="bar"></span>Experience</a></li>
+            <li><a href="#vetra"><span class="bar"></span>Vetra</a></li>
+            <li><a href="#projects"><span class="bar"></span>Projects</a></li>
+            <li><a href="#skills"><span class="bar"></span>Skills</a></li>
+            <li><a href="#contact"><span class="bar"></span>Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="cta">
+          <a class="btn primary" href="mailto:adeeshdevanand@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        </div>
+
+        <ul class="socials" aria-label="Profiles">
+          <li><a href="https://github.com/Adeesh-devanand" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+          <li><a href="mailto:adeeshdevanand@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+          <li><button class="theme" type="button" aria-label="Switch colour theme"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ============ RIGHT: content ============ -->
+    <main id="main">
+
+
+      <section id="about" class="sec">
+        <h2 class="sec-title">About</h2>
+        <p>I'm a third-year Computer Science student at the <strong>University of British Columbia</strong>, now on my third co-op term. At <strong>Ericsson</strong> and <strong>Nokia</strong> I've built AI agentic systems and the frameworks that test and tune them.</p>
+        <p>Outside work I build hardware. <a href="#vetra">Vetra</a>, the startup I founded, is a quit-nicotine device with its own 4-layer RF PCB, ESP32-C3 firmware, iOS app and AWS backend. Lately I've been writing an iPhone app that measures motorcycle wheelie angle, because I ride.</p>
+        <p class="muted">Away from a keyboard: hiking, rock climbing and motorcycles.</p>
+      </section>
+
+      <section id="experience" class="sec">
+        <h2 class="sec-title">Experience</h2>
+        <ol class="timeline">
+
+          <li class="job">
+            <div class="when">May 2026 – Present</div>
+            <div class="what">
+              <h3>RAN Reliability Engineer (Co-op) · <a href="https://www.ericsson.com/" target="_blank" rel="noopener">Ericsson</a></h3>
+              <p class="loc">Ottawa, ON</p>
+              <p class="brief">Building AI agentic systems and the frameworks that test and tune them.</p>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="when">2024 – 2025</div>
+            <div class="what">
+              <h3>Software Developer (Co-op) · <a href="https://www.nokia.com/" target="_blank" rel="noopener">Nokia</a></h3>
+              <p class="loc">Ottawa, ON · two terms: Jan – Sep 2024 and May – Dec 2025</p>
+              <p class="brief">Built AI agentic systems and testing frameworks.</p>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="when">Oct 2021 – Jul 2022</div>
+            <div class="what">
+              <h3>Developer Relations (Part-time) · gopaddle</h3>
+              <p class="loc">Bangalore, India</p>
+              <p class="brief">Community and docs for <a href="https://github.com/gopaddle-io/configurator" target="_blank" rel="noopener">Configurator</a>, an open-source Kubernetes tool.</p>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="when">May 2023 – Aug 2024</div>
+            <div class="what">
+              <h3>Leadership · Science Undergraduate Society, UBC</h3>
+              <p class="loc">Vancouver, BC</p>
+              <p class="brief">Projects Commissioner and Computer Science Representative.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============ Featured: Vetra ============ -->
+      <section id="vetra" class="sec">
+        <h2 class="sec-title">Featured · Vetra</h2>
+        <article class="feature">
+          <div class="feature-hero">
+            <picture>
+              <source srcset="assets/img/vetra-hero.webp" type="image/webp">
+              <img src="assets/img/vetra-hero.jpg" width="1200" height="800" loading="lazy" alt="Three Vetra devices, matte black with a teal light line, leaning on a rock">
+            </picture>
+            <div class="feature-badge"><img src="assets/img/vetra-flame.png" width="28" height="56" alt="" aria-hidden="true">Founder · Feb 2025 – Nov 2025</div>
+          </div>
+
+          <div class="feature-body">
+            <h3>A device that helps people quit nicotine</h3>
+            <p>Vetra is a smart vape that counts every puff and <strong>locks itself</strong> once the day's limit is reached. The iOS app sets that limit from a personalized quit plan and lowers it over time. I took it from idea to working hardware: board, firmware, app and cloud.</p>
+
+            <ul class="awards">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg>Runner-up, V2RF Pitch Competition 2025</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg>Round 2, New Ventures BC 2025</li>
+            </ul>
+
+            <div class="stack">
+              <div>
+                <h4>Hardware</h4>
+                <p>4-layer RF PCB: ESP32-C3, power and charging, impedance-matched antenna.</p>
+              </div>
+              <div>
+                <h4>Firmware · C++17</h4>
+                <p>Puff-count state machine and coil lock, deep sleep with GPIO wake, state kept across sleep in flash and RTC memory, BLE GATT link with time sync and retry/backoff, log streaming from a ring buffer.</p>
+              </div>
+              <div>
+                <h4>iOS app · Swift</h4>
+                <p>SwiftUI, CoreBluetooth and CoreData in MVVM, offline-first, with unit, fuzz and UI tests in XCTest.</p>
+              </div>
+              <div>
+                <h4>Cloud · AWS</h4>
+                <p>API Gateway, Lambda and DynamoDB single-table design; Cognito with Google and Apple sign-in and RBAC from JWT claims; WAF; dev, stage and prod in Terraform.</p>
+              </div>
+            </div>
+
+            <div class="phones" role="list" aria-label="Vetra app screens">
+              <figure role="listitem"><img src="assets/img/vetra-app-tracking.webp" width="360" height="781" loading="lazy" alt="App screen: unlocked, 46 of 100 puffs left today"><figcaption>Daily limit</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/vetra-app-locked.webp" width="360" height="781" loading="lazy" alt="App screen: device locked until the daily reset"><figcaption>Auto-lock</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/vetra-app-progress.webp" width="360" height="781" loading="lazy" alt="App screen: chart of daily puff count over a week"><figcaption>Progress</figcaption></figure>
+              <figure role="listitem" class="device"><img src="assets/img/vetra-device.webp" width="495" height="519" loading="lazy" alt="3D render of the Vetra device with its USB-C port"><figcaption>Enclosure</figcaption></figure>
+            </div>
+
+            <p class="links">
+              <a class="link" href="https://myvetra.ca/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>myvetra.ca</a>
+              <a class="link" href="https://github.com/my-vetra" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Code: firmware, iOS app, AWS</a>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ============ Projects ============ -->
+      <section id="projects" class="sec">
+        <h2 class="sec-title">Projects</h2>
+        <div class="grid">
+
+          <a class="card" href="https://github.com/Adeesh-devanand/motorcycle-wheelie-app" target="_blank" rel="noopener">
+            <div class="card-top"><img src="assets/img/loftmeter.webp" width="44" height="44" loading="lazy" alt="" aria-hidden="true"><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>LoftMeter</h3>
+            <p>iPhone app that measures a motorcycle's wheelie angle, speed and lean from the gyro and accelerometer. The core is pure Swift with no platform imports, so one pipeline runs live on the bike, in replay and in tests on Linux.</p>
+            <ul class="tags"><li>Swift</li><li>CoreMotion</li><li>Sensor fusion</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/Adeesh-devanand/KubeSage" target="_blank" rel="noopener">
+            <div class="card-top"><img src="assets/img/kubesage.png" width="44" height="44" loading="lazy" alt="" aria-hidden="true"><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>KubeSage</h3>
+            <p>Kubernetes troubleshooting copilot. GPT-4o calls the Python Kubernetes client through 14 node and pod diagnostics and returns structured JSON. Served as a FastAPI WebSocket chat and deployed with Docker and Helm.</p>
+            <ul class="tags"><li>Python</li><li>LangChain</li><li>Kubernetes</li><li>FastAPI</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/Adeesh-devanand/Athlos" target="_blank" rel="noopener">
+            <div class="card-top"><span class="glyph" aria-hidden="true">Ath</span><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>Athlos</h3>
+            <p>Prototyped a smart gym carabiner designed to track reps, weight and form. I designed the PCBs, wrote the ESP32 force-sensor firmware and built a Kotlin companion app over BLE.</p>
+            <ul class="tags"><li>C++</li><li>ESP32</li><li>Kotlin</li><li>BLE</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/Adeesh-devanand/trading-framework" target="_blank" rel="noopener">
+            <div class="card-top"><span class="glyph" aria-hidden="true">TF</span><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>Trading framework</h3>
+            <p>Backtest and paper-trading framework that runs several bots on one brokerage account. The same bot code runs in backtest and live, with virtual sub-accounts, position caps, a kill switch and a cached Bedrock LLM layer.</p>
+            <ul class="tags"><li>Python</li><li>NautilusTrader</li><li>Bedrock</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/Adeesh-devanand/PySyncChain" target="_blank" rel="noopener">
+            <div class="card-top"><span class="glyph" aria-hidden="true">#</span><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>PySyncChain</h3>
+            <p>SHA-256 blockchain in Python with an ECDSA wallet that checks pending transactions against an async UTXO pool to prevent double-spending. Blocks broadcast over FastAPI WebSockets.</p>
+            <ul class="tags"><li>Python</li><li>asyncio</li><li>FastAPI</li></ul>
+          </a>
+
+          <a class="card" href="https://github.com/Adeesh-devanand/Blind-Maze" target="_blank" rel="noopener">
+            <div class="card-top"><span class="glyph" aria-hidden="true">BM</span><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+            <h3>Blind Maze</h3>
+            <p>Java Swing game where you reach the exit before an AI monster catches you. A refactor to Flyweight and Observer patterns cut memory use 70% and disk use 60–86%.</p>
+            <ul class="tags"><li>Java</li><li>Swing</li><li>MySQL</li></ul>
+          </a>
+        </div>
+        <p class="more"><a class="link" href="https://github.com/Adeesh-devanand?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </section>
+
+      <!-- ============ Skills ============ -->
+      <section id="skills" class="sec">
+        <h2 class="sec-title">Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, Java, C++, Swift, Kotlin, SQL, Bash</dd></div>
+          <div><dt>AI &amp; LLM</dt><dd>LLM agents, MCP, A2A, RAG, LangGraph, LangChain, DSPy, Amazon Bedrock, LLM evals</dd></div>
+          <div><dt>Backend</dt><dd>REST, gRPC, WebSockets, FastAPI, Spring, Kafka, PostgreSQL, DynamoDB, OAuth 2.0</dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Azure, Docker, Kubernetes, Helm, Argo CD, GitLab CI/CD, Terraform, Linux</dd></div>
+          <div><dt>Embedded &amp; mobile</dt><dd>ESP32-C3, BLE GATT, RF PCB design, PlatformIO, SwiftUI, CoreBluetooth</dd></div>
+        </dl>
+
+        <h3 class="sub">Education</h3>
+        <div class="edu">
+          <p class="edu-school">University of British Columbia, Vancouver</p>
+          <p>BSc Computer Science · 3rd year · Sep 2022 – May 2028 (expected)</p>
+        </div>
+
+        <h3 class="sub">Recognition</h3>
+        <ul class="recog">
+          <li>Runner-up, V2RF Pitch Competition (2025) · Round 2, New Ventures BC (2025)</li>
+          <li>Outstanding International Student Award, UBC: merit-based entrance scholarship</li>
+          <li>17th of 176, HackVH 2021 hackathon</li>
+        </ul>
+      </section>
+
+      <!-- ============ Contact ============ -->
+      <section id="contact" class="sec contact">
+        <h2 class="sec-title">Contact</h2>
+        <p class="big">Hiring interns for Summer or Fall 2027?</p>
+        <p>I'm looking for software, AI and embedded roles in Canada or the US. Email is the fastest way to reach me, and I'm happy to send my resume.</p>
+        <p class="cta">
+          <a class="btn primary" href="mailto:adeeshdevanand@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>adeeshdevanand@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        </p>
+      </section>
+
+      <footer class="foot">
+        <p>Written by hand in HTML and CSS, hosted on GitHub Pages. Updated December 2026.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
