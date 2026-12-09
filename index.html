@@ -270,6 +270,10 @@
                 <h4>Data quality</h4>
                 <p>iPhone motion sensors cap at 100 Hz, while engine vibration sits at 30–200 Hz and folds into the signal. That can't be filtered out, so the app detects it: runs with high vibration, saturated samples, a dropped sample rate or gaps are flagged and kept out of personal bests.</p>
               </div>
+              <div class="wide">
+                <h4>Cloud · AWS</h4>
+                <p>Beta builds can send diagnostic logs back for tuning. Sharing stays off until the rider opts in, runs only on Wi-Fi, and strips GPS coordinates from the copy it sends. The app gets a presigned URL from API Gateway and a Python Lambda, then uploads straight to a private, encrypted S3 bucket where logs expire after 90 days. The whole stack is one CloudFormation template, and the Lambda's IAM role can only write to that one bucket prefix.</p>
+              </div>
             </div>
 
             <div class="phones" role="list" aria-label="LoftMeter app screens">
@@ -281,7 +285,7 @@
 
             <p class="links">
               <a class="link" href="https://loftmeter.com/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>loftmeter.com</a>
-              <a class="link" href="https://github.com/Adeesh-devanand/motorcycle-wheelie-app" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Code: Swift core, iOS app, replay CLI</a>
+              <a class="link" href="https://github.com/Adeesh-devanand/motorcycle-wheelie-app" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Code: Swift core, iOS app, AWS</a>
             </p>
           </div>
         </article>

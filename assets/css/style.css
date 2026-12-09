@@ -250,6 +250,7 @@ main { padding: 1rem 0 4rem; }
 .stack { display: grid; gap: .8rem; margin-bottom: 1.5rem; }
 @media (min-width: 640px) { .stack { grid-template-columns: 1fr 1fr; } }
 .stack > div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; }
+.stack > .wide { grid-column: 1 / -1; }
 .stack h4 { font: 700 .72rem/1 var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .12em; margin-bottom: .5rem; }
 .stack p { margin: 0; font-size: .9rem; line-height: 1.55; }
 
