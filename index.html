@@ -70,6 +70,7 @@
     <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></g></symbol>
     <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></g></symbol>
   </svg>
 
@@ -94,6 +95,7 @@
             <li><a href="#about"><span class="bar"></span>About</a></li>
             <li><a href="#experience"><span class="bar"></span>Experience</a></li>
             <li><a href="#vetra"><span class="bar"></span>Vetra</a></li>
+            <li><a href="#loftmeter"><span class="bar"></span>LoftMeter</a></li>
             <li><a href="#projects"><span class="bar"></span>Projects</a></li>
             <li><a href="#skills"><span class="bar"></span>Skills</a></li>
             <li><a href="#contact"><span class="bar"></span>Contact</a></li>
@@ -121,7 +123,7 @@
       <section id="about" class="sec">
         <h2 class="sec-title">About</h2>
         <p>I'm a third-year Computer Science student at the <strong>University of British Columbia</strong>, now on my third co-op term. At <strong>Ericsson</strong> and <strong>Nokia</strong> I've built AI agentic systems and the frameworks that test and tune them.</p>
-        <p>Outside work I build hardware. <a href="#vetra">Vetra</a>, the startup I founded, is a quit-nicotine device with its own 4-layer RF PCB, ESP32-C3 firmware, iOS app and AWS backend. Most recently I've been building an iPhone app that measures motorcycle wheelie angle to guide stunt-riders and warn them with a beep if they go too far...(I ride motorcycles 🏍️).</p>
+        <p>Outside work I build hardware. <a href="#vetra">Vetra</a>, the startup I founded, is a quit-nicotine device with its own 4-layer RF PCB, ESP32-C3 firmware, iOS app and AWS backend. Most recently I've been building <a href="#loftmeter">an iPhone app</a> that measures motorcycle wheelie angle to guide stunt-riders and warn them with a beep if they go too far...(I ride motorcycles 🏍️).</p>
         <p class="muted">Away from a keyboard: hiking, rock climbing and motorcycles.</p>
       </section>
 
@@ -231,17 +233,64 @@
         </article>
       </section>
 
+      <!-- ============ Featured: LoftMeter ============ -->
+      <section id="loftmeter" class="sec">
+        <h2 class="sec-title">Featured · LoftMeter</h2>
+        <article class="feature">
+          <div class="feature-hero lm">
+            <picture>
+              <source srcset="assets/img/loftmeter-hero.webp" type="image/webp">
+              <img src="assets/img/loftmeter-hero.jpg" width="1200" height="800" loading="lazy" alt="A stunt rider holding a high wheelie under a steel bridge at night">
+            </picture>
+            <div class="feature-badge"><img class="app-icon" src="assets/img/loftmeter.webp" width="24" height="24" alt="" aria-hidden="true">Personal project · Aug 2026 – Present</div>
+          </div>
+
+          <div class="feature-body">
+            <h3>A wheelie meter for the phone on your bike</h3>
+            <p>LoftMeter turns an iPhone mounted on a motorcycle into a wheelie coach. It shows the angle and speed live against target ranges, and plays a tone that gets <strong>faster and higher</strong> as the front wheel rises, so the rider hears when they're near the limit without looking down. Every attempt is saved for review afterwards.</p>
+
+            <ul class="awards">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Coming soon on iPhone</li>
+            </ul>
+
+            <div class="stack">
+              <div>
+                <h4>Angle estimation</h4>
+                <p>An accelerometer can't tell gravity from thrust: 0.5 g of forward acceleration reads as 26.6° of false tilt, right when a wheelie happens. So the app measures gyro bias once while the bike is still, then integrates the raw gyro as a quaternion. The accelerometer only anchors gravity and detects rest.</p>
+              </div>
+              <div>
+                <h4>Core · pure Swift</h4>
+                <p>The pipeline is a pure function over timestamped sensor samples, with no CoreMotion or UI imports. The same code runs live on the bike, replays recorded rides from a file, and runs its tests on Linux in CI. A <code>motolog</code> CLI generates synthetic rides and replays real ones.</p>
+              </div>
+              <div>
+                <h4>iOS app · SwiftUI</h4>
+                <p>Two-step setup: a still-bike gyro zero, then a one-swipe mount alignment. Live angle and speed gauges, an audio cue drawn from a configurable angle-to-tone curve, and run history with time spent in each target range. Speed comes from GPS.</p>
+              </div>
+              <div>
+                <h4>Data quality</h4>
+                <p>iPhone motion sensors cap at 100 Hz, while engine vibration sits at 30–200 Hz and folds into the signal. That can't be filtered out, so the app detects it: runs with high vibration, saturated samples, a dropped sample rate or gaps are flagged and kept out of personal bests.</p>
+              </div>
+            </div>
+
+            <div class="phones" role="list" aria-label="LoftMeter app screens">
+              <figure role="listitem"><img src="assets/img/loftmeter-app-gyro.webp" width="360" height="738" loading="lazy" alt="Setup screen: hold the bike upright and still, engine off, with a progress bar at 27%"><figcaption>Gyro zero</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-align.webp" width="360" height="738" loading="lazy" alt="Setup screen: draw a line along the bike, back to front, to align the phone mount"><figcaption>Alignment</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-live.webp" width="360" height="738" loading="lazy" alt="Live screen: angle and speed gauges with target ranges, 28 degrees, wheelie time 8.1 seconds"><figcaption>Live</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-run.webp" width="360" height="738" loading="lazy" alt="Run details: 12.2 second wheelie, 58 degree max angle, angle chart against a 35 to 45 degree target band"><figcaption>Run review</figcaption></figure>
+            </div>
+
+            <p class="links">
+              <a class="link" href="https://loftmeter.com/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>loftmeter.com</a>
+              <a class="link" href="https://github.com/Adeesh-devanand/motorcycle-wheelie-app" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Code: Swift core, iOS app, replay CLI</a>
+            </p>
+          </div>
+        </article>
+      </section>
+
       <!-- ============ Projects ============ -->
       <section id="projects" class="sec">
         <h2 class="sec-title">Projects</h2>
         <div class="grid">
-
-          <a class="card" href="https://github.com/Adeesh-devanand/motorcycle-wheelie-app" target="_blank" rel="noopener">
-            <div class="card-top"><img src="assets/img/loftmeter.webp" width="44" height="44" loading="lazy" alt="" aria-hidden="true"><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-            <h3>LoftMeter</h3>
-            <p>iPhone app that measures a motorcycle's wheelie angle, speed and lean from the gyro and accelerometer. The core is pure Swift with no platform imports, so one pipeline runs live on the bike, in replay and in tests on Linux.</p>
-            <ul class="tags"><li>Swift</li><li>CoreMotion</li><li>Sensor fusion</li></ul>
-          </a>
 
           <a class="card" href="https://github.com/Adeesh-devanand/KubeSage" target="_blank" rel="noopener">
             <div class="card-top"><img src="assets/img/kubesage.png" width="44" height="44" loading="lazy" alt="" aria-hidden="true"><svg class="ic out" aria-hidden="true"><use href="#i-arrow"/></svg></div>

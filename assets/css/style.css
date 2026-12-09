@@ -260,6 +260,10 @@ main { padding: 1rem 0 4rem; }
 .phones figcaption { font: 600 .7rem/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin-top: .5rem; }
 @media (max-width: 480px) { .phones { grid-template-columns: repeat(2, 1fr); } }
 
+/* LoftMeter feature: a slightly taller hero keeps the rider's helmet and rear wheel in frame; square app icon in the badge */
+.feature-hero.lm img { aspect-ratio: 3 / 1.8; object-position: 50% 69%; }
+.feature-badge img.app-icon { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
+
 .links { display: flex; flex-wrap: wrap; gap: 1.2rem; margin: 0; }
 
 /* Project cards */
