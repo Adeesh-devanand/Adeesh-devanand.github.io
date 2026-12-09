@@ -12,7 +12,7 @@
   }
 
   // Highlight the nav link for the section in view.
-  var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
+  var links = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
   if ("IntersectionObserver" in window && links.length) {
     var byId = {};
     links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });

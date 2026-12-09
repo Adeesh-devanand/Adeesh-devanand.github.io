@@ -74,57 +74,48 @@
     <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></g></symbol>
   </svg>
 
-  <div class="layout">
-    <!-- ============ LEFT: identity, sticky on desktop ============ -->
-    <header class="side">
-      <div class="side-inner">
-        <picture>
-          <source srcset="assets/img/adeesh.webp" type="image/webp">
-          <img class="avatar" src="assets/img/adeesh.jpg" width="112" height="112" alt="Portrait of Adeesh Devanand">
-        </picture>
-
-        <h1 class="name">Adeesh Devanand</h1>
-        <p class="role">Software engineer · AI systems, backend &amp; embedded</p>
-        <p class="pitch">I build AI agentic systems, the frameworks that test and tune them, and hardware that ships.</p>
-
-        <p class="status"><span class="dot" aria-hidden="true"></span>Open to internships from Summer 2027 · Canada &amp; US</p>
-        <p class="where"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Vancouver, BC · on co-op in Ottawa</p>
-
-        <nav class="toc" aria-label="Sections">
-          <ul>
-            <li><a href="#about"><span class="bar"></span>About</a></li>
-            <li><a href="#experience"><span class="bar"></span>Experience</a></li>
-            <li><a href="#vetra"><span class="bar"></span>Vetra</a></li>
-            <li><a href="#loftmeter"><span class="bar"></span>LoftMeter</a></li>
-            <li><a href="#projects"><span class="bar"></span>Projects</a></li>
-            <li><a href="#skills"><span class="bar"></span>Skills</a></li>
-            <li><a href="#contact"><span class="bar"></span>Contact</a></li>
-          </ul>
-        </nav>
-
-        <div class="cta">
-          <a class="btn primary" href="mailto:adeeshdevanand@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
-        </div>
-
-        <ul class="socials" aria-label="Profiles">
-          <li><a href="https://github.com/Adeesh-devanand" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
-          <li><a href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
-          <li><a href="mailto:adeeshdevanand@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
-          <li><button class="theme" type="button" aria-label="Switch colour theme"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button></li>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">Adeesh Devanand</a>
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#vetra">Vetra</a></li>
+          <li><a href="#loftmeter">LoftMeter</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </header>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch colour theme"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+    </div>
+  </header>
 
-    <!-- ============ RIGHT: content ============ -->
+  <div class="layout">
     <main id="main">
 
+      <!-- ============ Hero ============ -->
+      <section id="top" class="hero">
+        <div class="hero-text">
+          <h1 class="name"><span class="hi">Hi,</span> I'm Adeesh</h1>
+          <p class="role">Software engineer · AI systems, backend &amp; embedded</p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>Open to internships from Summer 2027 · Canada &amp; US</p>
 
-      <section id="about" class="sec">
-        <h2 class="sec-title">About</h2>
-        <p>I'm a third-year Computer Science student at the <strong>University of British Columbia</strong>, now on my third co-op term. At <strong>Ericsson</strong> and <strong>Nokia</strong> I've built AI agentic systems and the frameworks that test and tune them.</p>
-        <p>Outside work I build hardware. <a href="#vetra">Vetra</a>, the startup I founded, is a quit-nicotine device with its own 4-layer RF PCB, ESP32-C3 firmware, iOS app and AWS backend. Most recently I've been building <a href="#loftmeter">an iPhone app</a> that measures motorcycle wheelie angle to guide stunt-riders and warn them with a beep if they go too far...(I ride motorcycles 🏍️).</p>
-        <p class="muted">Away from a keyboard: hiking, rock climbing and motorcycles.</p>
+          <p>I'm a third-year Computer Science student at the <strong>University of British Columbia</strong>, now on my third co-op term. At <strong>Ericsson</strong> and <strong>Nokia</strong> I've built AI agentic systems and the frameworks that test and tune them.</p>
+          <p>Outside work I build hardware. <a href="#vetra">Vetra</a>, the startup I founded, is a quit-nicotine device with its own 4-layer RF PCB, ESP32-C3 firmware, iOS app and AWS backend. Most recently I've been building <a href="#loftmeter">an iPhone app</a> that measures motorcycle wheelie angle to guide stunt-riders and warn them with a beep if they go too far...(I ride motorcycles 🏍️).</p>
+          <p class="muted">Away from a keyboard: hiking, rock climbing and motorcycles.</p>
+
+          <p class="where"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Vancouver, BC · on co-op in Ottawa</p>
+          <div class="cta">
+            <a class="btn primary" href="mailto:adeeshdevanand@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+            <a class="btn" href="https://www.linkedin.com/in/adeesh-devanand" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a class="btn" href="https://github.com/Adeesh-devanand" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+        </div>
+        <picture class="hero-photo">
+          <source srcset="assets/img/adeesh.webp" type="image/webp">
+          <img class="avatar" src="assets/img/adeesh.jpg" width="560" height="560" alt="Portrait of Adeesh Devanand">
+        </picture>
       </section>
 
       <section id="experience" class="sec">
@@ -180,14 +171,22 @@
 
       <!-- ============ Featured: Vetra ============ -->
       <section id="vetra" class="sec">
-        <h2 class="sec-title">Featured · Vetra</h2>
+        <h2 class="sec-title"><span class="kicker">Featured</span>Vetra</h2>
         <article class="feature">
-          <div class="feature-hero">
-            <picture>
-              <source srcset="assets/img/vetra-hero.webp" type="image/webp">
-              <img src="assets/img/vetra-hero.jpg" width="1200" height="800" loading="lazy" alt="Three Vetra devices, matte black with a teal light line, leaning on a rock">
-            </picture>
-            <div class="feature-badge"><img src="assets/img/vetra-flame.png" width="28" height="56" alt="" aria-hidden="true">Founder · Feb 2025 – Nov 2025</div>
+          <div class="feature-media">
+            <div class="feature-hero">
+              <picture>
+                <source srcset="assets/img/vetra-hero.webp" type="image/webp">
+                <img src="assets/img/vetra-hero.jpg" width="1200" height="800" loading="lazy" alt="Three Vetra devices, matte black with a teal light line, leaning on a rock">
+              </picture>
+              <div class="feature-badge"><img src="assets/img/vetra-flame.png" width="28" height="56" alt="" aria-hidden="true">Founder · Feb 2025 – Nov 2025</div>
+            </div>
+            <div class="phones" role="list" aria-label="Vetra app screens">
+              <figure role="listitem"><img src="assets/img/vetra-app-tracking.webp" width="360" height="781" loading="lazy" alt="App screen: unlocked, 46 of 100 puffs left today"><figcaption>Daily limit</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/vetra-app-locked.webp" width="360" height="781" loading="lazy" alt="App screen: device locked until the daily reset"><figcaption>Auto-lock</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/vetra-app-progress.webp" width="360" height="781" loading="lazy" alt="App screen: chart of daily puff count over a week"><figcaption>Progress</figcaption></figure>
+              <figure role="listitem" class="device"><img src="assets/img/vetra-device.webp" width="495" height="519" loading="lazy" alt="3D render of the Vetra device with its USB-C port"><figcaption>Enclosure</figcaption></figure>
+            </div>
           </div>
 
           <div class="feature-body">
@@ -218,13 +217,6 @@
               </div>
             </div>
 
-            <div class="phones" role="list" aria-label="Vetra app screens">
-              <figure role="listitem"><img src="assets/img/vetra-app-tracking.webp" width="360" height="781" loading="lazy" alt="App screen: unlocked, 46 of 100 puffs left today"><figcaption>Daily limit</figcaption></figure>
-              <figure role="listitem"><img src="assets/img/vetra-app-locked.webp" width="360" height="781" loading="lazy" alt="App screen: device locked until the daily reset"><figcaption>Auto-lock</figcaption></figure>
-              <figure role="listitem"><img src="assets/img/vetra-app-progress.webp" width="360" height="781" loading="lazy" alt="App screen: chart of daily puff count over a week"><figcaption>Progress</figcaption></figure>
-              <figure role="listitem" class="device"><img src="assets/img/vetra-device.webp" width="495" height="519" loading="lazy" alt="3D render of the Vetra device with its USB-C port"><figcaption>Enclosure</figcaption></figure>
-            </div>
-
             <p class="links">
               <a class="link" href="https://myvetra.ca/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>myvetra.ca</a>
               <a class="link" href="https://github.com/my-vetra" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Code: firmware, iOS app, AWS</a>
@@ -235,14 +227,22 @@
 
       <!-- ============ Featured: LoftMeter ============ -->
       <section id="loftmeter" class="sec">
-        <h2 class="sec-title">Featured · LoftMeter</h2>
+        <h2 class="sec-title"><span class="kicker">Featured</span>LoftMeter</h2>
         <article class="feature">
-          <div class="feature-hero lm">
-            <picture>
-              <source srcset="assets/img/loftmeter-hero.webp" type="image/webp">
-              <img src="assets/img/loftmeter-hero.jpg" width="1200" height="800" loading="lazy" alt="A stunt rider holding a high wheelie under a steel bridge at night">
-            </picture>
-            <div class="feature-badge"><img class="app-icon" src="assets/img/loftmeter.webp" width="24" height="24" alt="" aria-hidden="true">Personal project · Aug 2026 – Present</div>
+          <div class="feature-media">
+            <div class="feature-hero lm">
+              <picture>
+                <source srcset="assets/img/loftmeter-hero.webp" type="image/webp">
+                <img src="assets/img/loftmeter-hero.jpg" width="1200" height="800" loading="lazy" alt="A stunt rider holding a high wheelie under a steel bridge at night">
+              </picture>
+              <div class="feature-badge"><img class="app-icon" src="assets/img/loftmeter.webp" width="24" height="24" alt="" aria-hidden="true">Personal project · Aug 2026 – Present</div>
+            </div>
+            <div class="phones" role="list" aria-label="LoftMeter app screens">
+              <figure role="listitem"><img src="assets/img/loftmeter-app-gyro.webp" width="360" height="738" loading="lazy" alt="Setup screen: hold the bike upright and still, engine off, with a progress bar at 27%"><figcaption>Gyro zero</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-align.webp" width="360" height="738" loading="lazy" alt="Setup screen: draw a line along the bike, back to front, to align the phone mount"><figcaption>Alignment</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-live.webp" width="360" height="738" loading="lazy" alt="Live screen: angle and speed gauges with target ranges, 28 degrees, wheelie time 8.1 seconds"><figcaption>Live</figcaption></figure>
+              <figure role="listitem"><img src="assets/img/loftmeter-app-run.webp" width="360" height="738" loading="lazy" alt="Run details: 12.2 second wheelie, 58 degree max angle, angle chart against a 35 to 45 degree target band"><figcaption>Run review</figcaption></figure>
+            </div>
           </div>
 
           <div class="feature-body">
@@ -274,13 +274,6 @@
                 <h4>Cloud · AWS</h4>
                 <p>Beta builds can send diagnostic logs back for tuning. Sharing stays off until the rider opts in, runs only on Wi-Fi, and strips GPS coordinates from the copy it sends. The app gets a presigned URL from API Gateway and a Python Lambda, then uploads straight to a private, encrypted S3 bucket where logs expire after 90 days. The whole stack is one CloudFormation template, and the Lambda's IAM role can only write to that one bucket prefix.</p>
               </div>
-            </div>
-
-            <div class="phones" role="list" aria-label="LoftMeter app screens">
-              <figure role="listitem"><img src="assets/img/loftmeter-app-gyro.webp" width="360" height="738" loading="lazy" alt="Setup screen: hold the bike upright and still, engine off, with a progress bar at 27%"><figcaption>Gyro zero</figcaption></figure>
-              <figure role="listitem"><img src="assets/img/loftmeter-app-align.webp" width="360" height="738" loading="lazy" alt="Setup screen: draw a line along the bike, back to front, to align the phone mount"><figcaption>Alignment</figcaption></figure>
-              <figure role="listitem"><img src="assets/img/loftmeter-app-live.webp" width="360" height="738" loading="lazy" alt="Live screen: angle and speed gauges with target ranges, 28 degrees, wheelie time 8.1 seconds"><figcaption>Live</figcaption></figure>
-              <figure role="listitem"><img src="assets/img/loftmeter-app-run.webp" width="360" height="738" loading="lazy" alt="Run details: 12.2 second wheelie, 58 degree max angle, angle chart against a 35 to 45 degree target band"><figcaption>Run review</figcaption></figure>
             </div>
 
             <p class="links">
@@ -337,6 +330,7 @@
       <!-- ============ Skills ============ -->
       <section id="skills" class="sec">
         <h2 class="sec-title">Skills</h2>
+        <div class="skills-wrap">
         <dl class="skills">
           <div><dt>Languages</dt><dd>Python, Java, C++, Swift, Kotlin, SQL, Bash</dd></div>
           <div><dt>AI &amp; LLM</dt><dd>LLM agents, MCP, A2A, RAG, LangGraph, LangChain, DSPy, Amazon Bedrock, LLM evals</dd></div>
@@ -345,6 +339,7 @@
           <div><dt>Embedded &amp; mobile</dt><dd>ESP32-C3, BLE GATT, RF PCB design, PlatformIO, SwiftUI, CoreBluetooth</dd></div>
         </dl>
 
+        <div class="skills-side">
         <h3 class="sub">Education</h3>
         <div class="edu">
           <p class="edu-school">University of British Columbia, Vancouver</p>
@@ -357,6 +352,8 @@
           <li>Outstanding International Student Award, UBC: merit-based entrance scholarship</li>
           <li>17th of 176, HackVH 2021 hackathon</li>
         </ul>
+        </div>
+        </div>
       </section>
 
       <!-- ============ Contact ============ -->
